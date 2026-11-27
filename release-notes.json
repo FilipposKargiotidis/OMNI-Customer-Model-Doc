@@ -1,6 +1,19 @@
 
  [
   {
+  "id": "payment-activity-update",
+  "date": "2026-11-27",
+  "category": "Payments",
+  "tags": ["IMPROVEMENT"],
+  "title": "Review payment activity more easily",
+  "subtitle": "See important payment details at a glance",
+  "summary": "A clearer activity view makes it easier to follow a payment.",
+  "media": {
+    "type": "image",
+    "url": "https://example.com/payment-activity.png",
+    "alt": "Preview of the payment activity view"
+  },
+  {
   "id": "payment-activity-review-hard",
   "date": "2026-11-25",
   "category": "Payments",
