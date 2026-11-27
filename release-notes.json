@@ -12,6 +12,7 @@
     "type": "image",
     "url": "https://example.com/payment-activity.png",
     "alt": "Preview of the payment activity view"
+  }
   },
   {
   "id": "payment-activity-review-hard",
